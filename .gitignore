@@ -2,6 +2,7 @@
 *.keystore
 *.jks
 *.apk
+!unduh/KertasCeria.apk
 android/out/
 android/d/
 __pycache__/

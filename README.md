@@ -4,7 +4,7 @@ Aplikasi permainan belajar berbahasa Indonesia untuk anak usia 3 sampai 5 tahun.
 
 ![Pratinjau 10 layar aplikasi](pratinjau.png)
 
-**[Coba di browser](https://shibghotallahmujaddidi-creator.github.io/Kertas-Ceria/)** · **[Unduh APK](https://github.com/shibghotallahmujaddidi-creator/Kertas-Ceria/releases/latest)**
+**[Coba di browser](https://shibghotallahmujaddidi-creator.github.io/Kertas-Ceria/)** · **[Unduh APK](https://github.com/shibghotallahmujaddidi-creator/Kertas-Ceria/raw/main/unduh/KertasCeria.apk)**
 
 ## Isi
 
@@ -27,7 +27,7 @@ Aplikasi permainan belajar berbahasa Indonesia untuk anak usia 3 sampai 5 tahun.
 
 ## Memasang di Android
 
-Butuh Android 7 ke atas. Unduh `KertasCeria.apk` dari halaman rilis, buka, lalu izinkan pemasangan dari sumber tersebut.
+Butuh Android 7 ke atas. Unduh [`KertasCeria.apk`](unduh/KertasCeria.apk), buka, lalu izinkan pemasangan dari sumber tersebut.
 
 ### Supaya anak tidak bisa keluar sembarangan
 
