@@ -1,0 +1,7 @@
+*.pem
+*.keystore
+*.jks
+*.apk
+android/out/
+android/d/
+__pycache__/
