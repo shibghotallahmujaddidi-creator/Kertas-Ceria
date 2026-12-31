@@ -1,6 +1,6 @@
 # Kertas Ceria
 
-Aplikasi permainan belajar berbahasa Indonesia untuk anak usia 3 sampai 5 tahun. Berjalan di Android tanpa internet, dan bisa dicoba di browser.
+Aplikasi permainan belajar berbahasa Indonesia untuk anak usia 2 sampai 5 tahun. Berjalan di Android tanpa internet, dan bisa dicoba di browser.
 
 ![Pratinjau 10 layar aplikasi](pratinjau.png)
 
@@ -8,18 +8,25 @@ Aplikasi permainan belajar berbahasa Indonesia untuk anak usia 3 sampai 5 tahun.
 
 ## Isi
 
-14 permainan, 269 level:
+23 permainan, 490 level, disusun per jenjang umur. Tab di halaman depan hanya menampilkan level untuk umur yang dipilih.
+
+| Umur | Level | Isi utama |
+|---|---|---|
+| 2 tahun | 45 | Oles warna, stiker bebas, melipat, gunting pendek, jalan lebar |
+| 3 tahun | 118 | Garis lengkung, labirin mudah, hindari rintangan, angka awal, bentuk |
+| 4 tahun | 159 | Huruf besar, angka lebih besar, papan angka, titik ke titik, mewarnai |
+| 5 tahun | 168 | Huruf kecil, menyusun kata, tambah kurang, labirin sulit |
 
 | Kelompok | Permainan |
 |---|---|
-| Pensil | Labirin, Ikuti Jejak, Menggambar |
-| Angka | Tulis Angka 0–30, Titik ke Titik, Berhitung |
-| Huruf | Huruf Besar, Huruf Kecil |
-| Tangan | Gunting, Tempel |
-| Warna | Mewarnai, Warna Angka |
-| Teliti | Cari yang Sama, Bentuk & Warna |
+| Pensil | Ikuti Garis, Jangan Sentuh, Labirin, Ikuti Jejak, Menggambar |
+| Angka | Tulis Angka, Titik ke Titik, Berhitung, Papan Angka, Tambah Kurang |
+| Huruf | Huruf Besar, Huruf Kecil, Susun Kata |
+| Tangan | Gunting, Tempel, Melipat, Stiker Bebas |
+| Warna | Oles Warna, Mewarnai, Warna Angka |
+| Teliti | Cari yang Sama, Bentuk & Warna, Kelompokkan |
 
-- Perintah dibacakan dengan suara anak (sintetis), tertanam di aplikasi.
+- Perintah dibacakan dengan suara "Kak Ceria" (sintetis, ElevenLabs), tertanam di aplikasi.
 - Jawaban salah tidak dihukum, dan tangan penunjuk muncul saat anak diam.
 - Profil tiap anak, "Main hari ini" sesuai umur, buku stiker.
 - Halaman orang tua: grafik kemajuan, batas waktu main, kata sandi.
@@ -39,12 +46,16 @@ HTML, SVG, dan JavaScript murni tanpa framework, dibungkus WebView Android.
 
 | Folder | Isi |
 |---|---|
-| `src/` | `art.js` gambar dan goresan huruf, `core.js` suara, panggung, dan layar, `games.js` permainan, `style.css` |
-| `alat/` | `build.py` merakit `index.html`; `daftar.js` dan `buat.py` membuat `suara.js` |
+| `src/` | `art.js` gambar dan goresan huruf, `core.js` suara, panggung, dan layar, `games.js` dan `games2.js` permainan serta pembagian jenjang, `style.css` |
+| `alat/` | `build.py` merakit `index.html`; `daftar.js` mendaftar semua potongan kalimat untuk `suara.js` |
 | `android/` | Manifest, kode pembungkus (smali), dan skrip perakit APK |
 
-Setelah mengubah `src/`, jalankan `python3 alat/build.py`. Kalau ada kalimat baru, jalankan `node alat/daftar.js`, lalu `python3 alat/buat.py`.
+Setelah mengubah `src/`, jalankan `python3 alat/build.py`. `suara.js` berisi `window.SUARA = {kalimat: mp3 base64}`. Kalau ada kalimat baru, jalankan `node alat/daftar.js` untuk melihat daftarnya, lalu tambahkan rekamannya ke berkas itu.
+
+## Pembuat
+
+Karya Shibghotallah Mujaddidi.
 
 ## Lisensi
 
-Lihat [LISENSI-PIHAK-KETIGA.md](LISENSI-PIHAK-KETIGA.md). Rekaman suara hanya untuk penggunaan nonkomersial.
+Lihat [LISENSI-PIHAK-KETIGA.md](LISENSI-PIHAK-KETIGA.md).
