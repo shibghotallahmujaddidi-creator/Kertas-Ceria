@@ -52,10 +52,6 @@ HTML, SVG, dan JavaScript murni tanpa framework, dibungkus WebView Android.
 
 Setelah mengubah `src/`, jalankan `python3 alat/build.py`. `suara.js` berisi `window.SUARA = {kalimat: mp3 base64}`. Kalau ada kalimat baru, jalankan `node alat/daftar.js` untuk melihat daftarnya, lalu tambahkan rekamannya ke berkas itu.
 
-## Pembuat
-
-Karya Shibghotallah Mujaddidi.
-
 ## Lisensi
 
 Lihat [LISENSI-PIHAK-KETIGA.md](LISENSI-PIHAK-KETIGA.md).
